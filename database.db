@@ -1,0 +1,12 @@
+insert into division (status, nombre, clave, descripcion, director) values (1, 'Ambiental', 'ABC', 'Division de ambiental', 'Luis Nava');
+insert into division (status, nombre, clave, descripcion, director) values (1, 'DTAI', 'ABCDF', 'Division de DTAI', 'Delgadillo');
+
+INSERT INTO programa_educativo (nombre, status, clave, descripcion, id_division) VALUES ('programacion', TRUE, 'AASSDD', 'Descripcioooon', 1);
+INSERT INTO programa_educativo (nombre, status, clave, descripcion, id_division) VALUES ('ciencias', FALSE, 'DDSSAA', 'Descripcion 2 de otro programa', 2);
+
+
+insert into profesor (nombre, status, clave, descripcion) values ('delgadillo', 1, '123', 'desccc');
+insert into profesor (nombre, status, clave, descripcion) values ('Alberto', 2, '222', 'desccc2');
+
+insert into profesor_division (division_id, profesor_id) values (1, 1);
+insert into profesor_division (division_id, profesor_id) values (1, 2);
