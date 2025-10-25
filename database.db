@@ -10,3 +10,16 @@ insert into profesor (nombre, status, clave, descripcion) values ('Alberto', 2, 
 
 insert into profesor_division (division_id, profesor_id) values (1, 1);
 insert into profesor_division (division_id, profesor_id) values (1, 2);
+
+
+
+-----------------------
+
+INSERT INTO entitya (nombre) VALUES ('entityA');
+INSERT INTO entitya (nombre) VALUES ('EntityA2');
+
+INSERT INTO entityb (nombre) VALUES ('EntityB');
+INSERT INTO entityb (nombre) VALUES ('EntityB2');
+INSERT INTO entityb_entitya (entityb_id, entitya_id) VALUES (1, 1);
+INSERT INTO entityb_entitya (entityb_id, entitya_id) VALUES (1, 2);
+INSERT INTO entityb_entitya (entityb_id, entitya_id) VALUES (2, 2);
